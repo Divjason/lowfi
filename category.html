@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Retail Demo · 카테고리</title><link rel="stylesheet" href="styles.css"/></head>
+<body data-page="category">
+  
+<header class="header">
+  <div class="container">
+    <div class="row">
+      <a class="logo" href="index.html"><span class="dot"></span> Retail Demo</a>
+      <div class="search">
+        <input placeholder="검색 (예: 샐러드, 티셔츠)"/>
+        <button class="btn">검색</button>
+      </div>
+      <a href="checkout.html" class="btn">장바구니 <span class="badge" data-cart-badge>0</span></a>
+    </div>
+    <nav class="nav container">
+      <a href="index.html" class="active">홈</a>
+      <a href="category.html">카테고리</a>
+      <a href="category.html?cat=식품/생필품">식품</a>
+      <a href="category.html?cat=패션/뷰티">패션</a>
+      <a href="category.html?cat=리빙/인테리어">리빙</a>
+      <a href="category.html?cat=디지털/가전">디지털</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="section">
+      <div class="filter-bar">
+        <b>정렬</b>
+        <select id="sort"><option value="rating">평점순</option><option value="priceAsc">가격 낮은순</option><option value="priceDesc">가격 높은순</option></select>
+        <div style="width:1px;height:22px;background:#e5e7eb"></div>
+        <b>카테고리</b>
+        <select id="cat"><option value="">전체</option><option>식품/생필품</option><option>패션/뷰티</option><option>리빙/인테리어</option><option>디지털/가전</option></select>
+      </div>
+      <div class="grid cols-4" id="category-grid"></div>
+    </section>
+  </main>
+  <div class="toast" aria-live="polite"></div>
+  <script src="app.js"></script>
+  
+<footer class="footer">
+  <div class="container">© 2025 Retail Demo · 교육용 데모 (브랜드 자산 미사용)</div>
+</footer>
+<div class="toast" aria-live="polite"></div>
+<script src="app.js"></script>
+
+</body></html>
